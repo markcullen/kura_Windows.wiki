@@ -5,10 +5,12 @@ The host system should be running 64 bit Windows 7 or later, and the following t
 ####JAVA JDK 1.7 or later
 
 ####Maven 3.0.5
-Details of the Maven project are available on their website at https://maven.apache.org
+Details of the Maven project are available on their website at https://maven.apache.org.
 
-The required file can be downloaded from here http://archive.apache.org/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.zip
+The required file can be downloaded from here:  
+><http://archive.apache.org/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.zip>
 
+Unpack the .zip file into \Program Files\apache-maven-3.0.5
 NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
 
 ####NSIS
