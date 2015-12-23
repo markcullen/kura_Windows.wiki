@@ -1,21 +1,23 @@
-64 bit Windows 7 or later
-
-JAVA JDK 1.7 or later
-
-Maven
-
-NSIS
-
-MinGW-w64
-
-Msysgit
-
-
 ##Building on A Windows Host
 
-Open the Bash shell from the Msysgit package
+The host system should be running 64 bit Windows 7 or later, and the following tools must be installed.
 
-Download the sources from Github
+####JAVA JDK 1.7 or later
+
+####Maven 3.0.5
+Details of the Maven project are available on their website at https://maven.apache.org/
+
+NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
+
+####NSIS
+
+####MinGW-w64
+
+####Msysgit
+
+From the Git entry on the start menu open, Git Bash to get a bash shell.
+
+Download the sources from Github.
 
     git clone -b develop https://github.com/markcullen/Kura_windows.git
 
