@@ -2,9 +2,9 @@
 
 The host system should be running 64 bit Windows 7 or later, and the following tools must be installed.
 
-####JAVA JDK 1.7 or later
+#####JAVA JDK 1.7 or later
 
-####Maven 3.0.5
+#####Maven 3.0.5
 Details of the Maven project are available on their website at https://maven.apache.org.
 
 The required file can be downloaded from here:  
@@ -17,11 +17,12 @@ Check maven is installed and working
 
 NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
 
-####NSIS
 
-####MinGW-w64
+#####NSIS
 
-####Msysgit
+#####MinGW-w64
+
+#####Msysgit
 
 From the Git entry on the start menu open, Git Bash to get a bash shell.
 
