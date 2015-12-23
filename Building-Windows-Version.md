@@ -19,8 +19,9 @@ NB: It is important to use version 3.0.5 as there are some plugin compatibility 
 
 
 #####NSIS
+NSIS is an open source project designed to build Windows installer packages.
 
-#####MinGW-w64
+More details are available on the project website at <http://nsis.sourceforge.net/Main_Page>
 
 #####Msysgit
 
