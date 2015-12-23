@@ -10,7 +10,11 @@ Details of the Maven project are available on their website at https://maven.apa
 The required file can be downloaded from here:  
 ><http://archive.apache.org/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.zip>
 
-Unpack the .zip file into \Program Files\apache-maven-3.0.5
+Unpack the .zip file into \Program Files, add the \Program Files\apache-maven-3.0.5\bin directory to the PATH, and create an M2_HOME environment variable set to \Program Files\apache-maven-3.0.5.
+
+Check maven is installed and working  
+>mvn -version
+
 NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
 
 ####NSIS
