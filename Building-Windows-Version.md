@@ -5,7 +5,8 @@ The host system should be running 64 bit Windows 7 or later, and the following t
 ####JAVA JDK
 
 The JDK provides the runtime environment and tools for the JAVA language used by KURA and the build system.
- 
+
+Select the Windows x64 installer from the download page at 
 ><http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
 
 ---
