@@ -14,7 +14,7 @@ The required file can be downloaded from here:
 
 Unpack the .zip file into \Program Files, add the \Program Files\apache-maven-3.0.5\bin directory to the PATH, and create an M2_HOME environment variable set to \Program Files\apache-maven-3.0.5.
 
-Check maven is installed and working  
+Check that maven is installed and working  
 >mvn -version
 
 NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
@@ -22,9 +22,33 @@ NB: It is important to use version 3.0.5 as there are some plugin compatibility 
 ---
 
 ####NSIS
+
 NSIS is an open source project designed to build Windows installer packages.
 
 More details are available on the project website at <http://nsis.sourceforge.net/Main_Page>
+
+Simply download and run the latest 2.x installer from the downloads page.
+
+Check that NSIS is installed and working
+>makensis -v 
+
+NB: 3.x versions of NSIS should also work but have not been tested.
+
+---
+
+####MinGW-w64
+
+MinGW-w64 is a port of the gcc tools designed to create Windows exectuatble.
+
+More details of the MinGW-w64 project are available on the project website at <http://mingw-w64.org/doku.php>
+
+From the downloads page select Mingw-builds, then select Sourceforge. This will open the Sourceforge page containing the Mingw-w64 installer. The installer must be run twice once for the 32 bit tools and once for the 64 bit tools.
+
+Run the installer and select i686 for the Architecture on the Settings page to install the 32 bit tools.
+
+Run the installer again and select x86_64 for the Architecture to install the 64 bit tools.
+
+NB: It is important to use MinGW-w64 not MinGW as it includes 64 bit compilers which are required to build KURA. 
 
 ---
 
