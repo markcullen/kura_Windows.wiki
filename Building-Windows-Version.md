@@ -40,7 +40,7 @@ NB: 3.x versions of NSIS should also work but have not been tested.
 
 MinGW-w64 is a port of the gcc tools designed to create Windows exectuatble.
 
-More details of the MinGW-w64 project are available on the project website at <http://mingw-w64.org/doku.php>
+More details are available on the project website at <http://mingw-w64.org/doku.php>
 
 From the downloads page select Mingw-builds, then select Sourceforge. This will open the Sourceforge page containing the Mingw-w64 installer. The installer must be run twice once for the 32 bit tools and once for the 64 bit tools.
 
@@ -56,7 +56,7 @@ NB: It is important to use MinGW-w64 not MinGW as it includes 64 bit compilers w
 
 Msysgit provides Git tools for Windows and includes a bash style shell used during the KURA build.
 
-More details of the Msysgit project are available on the project website at <https://git-for-windows.github.io/>
+More details are available on the project website at <https://git-for-windows.github.io/>
 
 Simply download and run the Msysgit installer.
  
