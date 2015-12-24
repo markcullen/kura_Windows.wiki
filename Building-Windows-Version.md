@@ -4,6 +4,8 @@ The host system should be running 64 bit Windows 7 or later, and the following t
 
 ####JAVA JDK 1.7 or later
 
+---
+
 ####Maven 3.0.5
 Details of the Maven project are available on their website at https://maven.apache.org.
 
@@ -17,10 +19,14 @@ Check maven is installed and working
 
 NB: It is important to use version 3.0.5 as there are some plugin compatibility issues with later versions.
 
+---
+
 ####NSIS
 NSIS is an open source project designed to build Windows installer packages.
 
 More details are available on the project website at <http://nsis.sourceforge.net/Main_Page>
+
+---
 
 ####Msysgit
 
