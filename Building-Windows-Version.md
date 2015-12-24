@@ -2,12 +2,19 @@
 
 The host system should be running 64 bit Windows 7 or later, and the following tools must be installed.
 
-####JAVA JDK 1.7 or later
+####JAVA JDK
+
+The JDK provides the runtime environment and tools for the JAVA language used by KURA and the build system.
+ 
+><http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
 
 ---
 
 ####Maven 3.0.5
-Details of the Maven project are available on their website at https://maven.apache.org.
+
+Maven is a JAVA based build system designed to help automate large JAVA base projects like KURA.
+
+More details are available on the project website at <https://maven.apache.org>.
 
 The required file can be downloaded from here:  
 ><http://archive.apache.org/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.zip>
