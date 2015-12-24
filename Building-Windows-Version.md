@@ -54,6 +54,13 @@ NB: It is important to use MinGW-w64 not MinGW as it includes 64 bit compilers w
 
 ####Msysgit
 
+Msysgit provides Git tools for Windows and includes a bash style shell used during the KURA build.
+
+More details of the Msysgit project are available on the project website at <https://git-for-windows.github.io/>
+
+Simply download and run the Msysgit installer.
+ 
+---
 From the Git entry on the start menu open, Git Bash to get a bash shell.
 
 Download the sources from Github.
