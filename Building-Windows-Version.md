@@ -37,6 +37,8 @@ More details are available on the project website at <http://nsis.sourceforge.ne
 
 Simply download and run the latest 2.x installer from the downloads page.
 
+Add the NSIS directory (Normally Program Files\NSIS) to your path.
+
 Check that NSIS is installed and working
 >makensis -v 
 
